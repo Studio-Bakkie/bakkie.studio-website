@@ -1,0 +1,16 @@
+---
+interface Props {
+  /** Op de 404-pagina speelt de link naar home de paginaovergang. */
+  transition?: boolean;
+}
+
+const { transition = false } = Astro.props;
+const href = transition ? '/' : '#home';
+---
+
+<header class="site-header studio-transition-fade">
+  <a href={href} aria-label="Studio Bakkie home" class="brand" data-transition={transition ? '' : undefined}>
+    <span aria-hidden="true" class="brand__mark">B</span>
+    Studio Bakkie
+  </a>
+</header>

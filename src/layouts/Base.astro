@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  noindex?: boolean;
+}
+
+const {
+  title = 'Studio Bakkie | Coming Soon',
+  description = 'Studio Bakkie builds thoughtful websites and apps. Bold ideas, beautifully built. Coming soon.',
+  noindex = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="preload" href="/fonts/space-grotesk-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL('/og-image.png', Astro.site)} />
+    <!-- Vroeg zetten, zodat de nieuwe pagina na een paginaovergang niet even zichtbaar knippert. -->
+    <script is:inline>
+      try {
+        var t = JSON.parse(sessionStorage.getItem('bakkie-page-transition') || 'null');
+        if (t) {
+          var r = document.documentElement;
+          r.dataset.pageTransition = 'in';
+          r.dataset.pageTransitionMode = t.mode;
+          r.style.setProperty('--page-transition-in', t.in + 'ms');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <slot />
+    <div id="transition-status" role="status" aria-live="polite" class="sr-only"></div>
+    <script>
+      import '../scripts/page-transition';
+    </script>
+  </body>
+</html>
