@@ -1,21 +1,33 @@
 # bakkie.studio-website
 
-Website van Studio Bakkie: Astro (statisch), gehost op GitHub Pages, domein `www.bakkie.studio` bij Strato.
+Website van Studio Bakkie: Astro (statisch), gehost op GitHub Pages, domein `www.bakkie.studio` bij Strato. Nu: de coming-soon-pagina en een 404-pagina, nagebouwd vanuit de live site.
 
 ## Lokaal
 
+Vereist Node.js 22 of hoger.
+
 ```
 npm install
-npm run dev
+npm run dev      # http://localhost:4321
+npm run build    # schrijft naar dist/
+npm run preview
 ```
+
+## Opbouw
+
+Zie [docs/ontwerp.md](docs/ontwerp.md) voor het merkpalet, de pagina's en de onderdelen, en [docs/stacki.md](docs/stacki.md) om de site visueel te bewerken met Stacki.
+
+## Kennis en context
+
+Deze repo is gekoppeld aan de Multi-Mind (`../multi-mind`) en de hackathon-kennis (`../studio-bakkie-hackathon`). Zet ze naast deze repo; zie [context.yaml](context.yaml), [INDEX.md](INDEX.md) en [AGENTS.md](AGENTS.md).
 
 ## Deploy
 
-Push naar `main` start `.github/workflows/deploy.yml`. Eenmalig in GitHub: Settings > Pages > Source: **GitHub Actions**, en custom domain `www.bakkie.studio`.
+Een pull request bouwt de site als controle (`.github/workflows/deploy.yml`). Een push naar `main` bouwt en publiceert op GitHub Pages. Eenmalig in GitHub: Settings > Pages > Source: **GitHub Actions**, en custom domain `www.bakkie.studio`. Merge naar `main` alleen na goedkeuring.
 
 ## DNS (Strato)
 
 - `A` voor `bakkie.studio`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - `CNAME` voor `www`: `studio-bakkie.github.io`
 
-Wijzig de DNS pas als de site live staat op GitHub Pages. Aansturing en afspraken staan in de repo `multi-mind`.
+Wijzig de DNS pas als de site live staat op GitHub Pages. De live site draait voorlopig nog op Vercel. Aansturing en afspraken staan in de repo `multi-mind`.

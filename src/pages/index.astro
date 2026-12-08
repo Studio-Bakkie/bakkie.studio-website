@@ -1,18 +1,62 @@
 ---
-const title = 'Studio Bakkie';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ColorFields from '../components/ColorFields.astro';
 ---
-<!doctype html>
-<html lang="nl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content="Studio Bakkie" />
-  </head>
-  <body>
-    <main>
-      <h1>{title}</h1>
-      <p>Website in opbouw.</p>
+
+<Base>
+  <div id="home" class="studio-coming-soon">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <Header />
+
+    <main id="main-content" tabindex="-1" class="site-main site-main--home">
+      <section aria-labelledby="coming-soon-title" class="intro studio-transition-fade">
+        <p class="badge">
+          <span aria-hidden="true" class="badge__dot"></span>
+          Website under construction
+        </p>
+        <h1 id="coming-soon-title" class="studio-coming-soon__title">Coming soon</h1>
+        <h2 class="tagline">Bold ideas, beautifully built.</h2>
+        <p class="lead">
+          We’re Studio Bakkie, a design agency building thoughtful websites and apps. We’re putting the finishing
+          touches on our new home.
+        </p>
+      </section>
+
+      <div class="studio-coming-soon__stage" data-webgl="false">
+        <canvas aria-hidden="true" class="studio-coming-soon__canvas"></canvas>
+        <ColorFields />
+        <a
+          href="/page-not-found"
+          aria-hidden="true"
+          tabindex="-1"
+          data-testid="transition-preview"
+          data-transition
+          class="studio-coming-soon__secret"></a>
+        <span aria-hidden="true" class="studio-coming-soon__shadow" data-paused="false"></span>
+        <div class="studio-coming-soon__orb-float" data-paused="false">
+          <button
+            type="button"
+            class="studio-coming-soon__orb"
+            aria-label="Pause floating orb"
+            aria-pressed="false"
+          >
+            <span aria-hidden="true" class="studio-coming-soon__orb-lens"></span>
+            <span aria-hidden="true" class="studio-coming-soon__orb-caustic"></span>
+            <span aria-hidden="true" class="studio-coming-soon__orb-sheen"></span>
+            <span aria-hidden="true" class="studio-coming-soon__orb-arc"></span>
+            <span aria-hidden="true" class="studio-coming-soon__orb-glint"></span>
+          </button>
+        </div>
+      </div>
     </main>
-  </body>
-</html>
+
+    <Footer />
+  </div>
+
+  <script>
+    import '../scripts/orb-toggle';
+  </script>
+</Base>

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "../multi-mind/organization-mind",
+      "../studio-bakkie-hackathon"
+    ],
+    "deny": [
+      "Edit(../multi-mind/**)",
+      "Write(../multi-mind/**)",
+      "Edit(../studio-bakkie-hackathon/**)",
+      "Write(../studio-bakkie-hackathon/**)"
+    ]
+  }
+}
