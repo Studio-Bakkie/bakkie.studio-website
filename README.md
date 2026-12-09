@@ -1,6 +1,6 @@
 # bakkie.studio-website
 
-Website van Studio Bakkie: Astro (statisch), gehost op GitHub Pages, domein `www.bakkie.studio` bij Strato. Nu: de coming-soon-pagina en een 404-pagina, nagebouwd vanuit de live site.
+Website van Studio Bakkie: Astro (statisch), gehost op Vercel, domein `www.bakkie.studio` (registrar en mail bij Strato). Nu: de coming-soon-pagina en een 404-pagina, nagebouwd vanuit de live site.
 
 ## Lokaal
 
@@ -27,11 +27,8 @@ In `.claude/skills/` staan de wrappers `/knowledge-pull` en `/knowledge-push`. Z
 
 ## Deploy
 
-Een pull request bouwt de site als controle (`.github/workflows/deploy.yml`). Een push naar `main` bouwt en publiceert op GitHub Pages. Eenmalig in GitHub: Settings > Pages > Source: **GitHub Actions**, en custom domain `www.bakkie.studio`. Merge naar `main` alleen na goedkeuring.
+De site draait op Vercel (team Spenser2, project `studio-bakkie`, gratis plan): `main` is productie en de branch `preview` is de Pre-Production-preview. Framework Astro, build `npm run build`, output `dist`. GitHub Pages is uitgeschakeld voor deze repo. Een pull request en een push naar `main` of `preview` draaien daarnaast een buildcontrole in GitHub Actions (`.github/workflows/build.yml`). Merge naar `main` alleen na goedkeuring.
 
-## DNS (Strato)
+## DNS
 
-- `A` voor `bakkie.studio`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-- `CNAME` voor `www`: `studio-bakkie.github.io`
-
-Wijzig de DNS pas als de site live staat op GitHub Pages. De live site draait voorlopig nog op Vercel. Aansturing en afspraken staan in de repo `multi-mind`.
+De nameservers van `bakkie.studio` staan bij Vercel; de DNS-records (ook de Strato-mailrecords) beheer je dus in Vercel, niet bij Strato. Aansturing en afspraken staan in de repo `multi-mind`.
