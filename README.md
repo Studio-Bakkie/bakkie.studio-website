@@ -21,6 +21,10 @@ Zie [project-mind/design/ontwerp.md](project-mind/design/ontwerp.md) en [project
 
 Deze repo is gekoppeld aan de Multi-Mind (`../multi-mind`) en de hackathon-kennis (`../studio-bakkie-hackathon`). Zet ze naast deze repo; zie [AGENTS.md](AGENTS.md) en [project-mind/INDEX.md](project-mind/INDEX.md).
 
+## Skills
+
+In `.claude/skills/` staan de wrappers `/knowledge-pull` en `/knowledge-push`. Ze lezen de centrale Skills in `../multi-mind/organization-mind/skills/`. Start Claude Code in deze map met `../multi-mind` en `../studio-bakkie-hackathon` ernaast; je Personal Mind (`~/personal-mind`) voeg je alleen toe als je dat wilt, met `claude --add-dir ~/personal-mind`.
+
 ## Deploy
 
 Een pull request bouwt de site als controle (`.github/workflows/deploy.yml`). Een push naar `main` bouwt en publiceert op GitHub Pages. Eenmalig in GitHub: Settings > Pages > Source: **GitHub Actions**, en custom domain `www.bakkie.studio`. Merge naar `main` alleen na goedkeuring.
