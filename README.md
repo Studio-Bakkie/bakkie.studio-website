@@ -15,11 +15,11 @@ npm run preview
 
 ## Opbouw
 
-Zie [docs/ontwerp.md](docs/ontwerp.md) voor het merkpalet, de pagina's en de onderdelen, en [docs/stacki.md](docs/stacki.md) om de site visueel te bewerken met Stacki.
+Zie [project-mind/design/ontwerp.md](project-mind/design/ontwerp.md) en [project-mind/brand.md](project-mind/brand.md) voor het merkpalet, de pagina's en de onderdelen, en [docs/stacki.md](docs/stacki.md) om de site visueel te bewerken met Stacki.
 
 ## Kennis en context
 
-Deze repo is gekoppeld aan de Multi-Mind (`../multi-mind`) en de hackathon-kennis (`../studio-bakkie-hackathon`). Zet ze naast deze repo; zie [context.yaml](context.yaml), [INDEX.md](INDEX.md) en [AGENTS.md](AGENTS.md).
+Deze repo is gekoppeld aan de Multi-Mind (`../multi-mind`) en de hackathon-kennis (`../studio-bakkie-hackathon`). Zet ze naast deze repo; zie [AGENTS.md](AGENTS.md) en [project-mind/INDEX.md](project-mind/INDEX.md).
 
 ## Deploy
 
