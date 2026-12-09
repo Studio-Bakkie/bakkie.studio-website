@@ -4,7 +4,7 @@ Status: coming-soon-pagina, nagebouwd in Astro vanuit de live site.
 
 ## Herkomst
 
-De live site `www.bakkie.studio` is een Vite/React/Tailwind-pagina in `TitoMikani/studio.bakkie` (gehost op Vercel). Deze repo bouwt dezelfde pagina na in Astro, zonder React, Tailwind of Supabase. De live site blijft voorlopig staan; De koppeling van het domein verandert pas als een Vercel-deployment van deze repo werkt.
+De live site `www.bakkie.studio` is een Vite/React/Tailwind-pagina in `TitoMikani/studio.bakkie` (gehost op Vercel). Deze repo bouwt dezelfde pagina na in Astro, zonder React, Tailwind of Supabase. De live site blijft voorlopig staan; de koppeling van het domein verandert pas als een Vercel-deployment van deze repo werkt.
 
 ## Pagina's
 
