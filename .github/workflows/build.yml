@@ -1,0 +1,22 @@
+name: Build
+
+# Alleen een buildcontrole. Publiceren (productie en previews) gebeurt via Vercel,
+# niet via GitHub Pages.
+on:
+  push:
+    branches: [main, preview]
+  pull_request:
+    branches: [main, preview]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: withastro/action@v3
+        with:
+          node-version: 22

@@ -4,12 +4,12 @@ Status: coming-soon-pagina, nagebouwd in Astro vanuit de live site.
 
 ## Herkomst
 
-De live site `www.bakkie.studio` is een Vite/React/Tailwind-pagina in `TitoMikani/studio.bakkie` (gehost op Vercel). Deze repo bouwt dezelfde pagina na in Astro, zonder React, Tailwind of Supabase. De live site blijft voorlopig staan; DNS verandert pas als deze site op GitHub Pages werkt.
+De live site `www.bakkie.studio` is een Vite/React/Tailwind-pagina in `TitoMikani/studio.bakkie` (gehost op Vercel). Deze repo bouwt dezelfde pagina na in Astro, zonder React, Tailwind of Supabase. De live site blijft voorlopig staan; De koppeling van het domein verandert pas als een Vercel-deployment van deze repo werkt.
 
 ## Pagina's
 
 - `/` (`src/pages/index.astro`): "Coming soon" met glazen bol. De bol is een knop die de zweefanimatie pauzeert.
-- `/404.html` (`src/pages/404.astro`): foutpagina met `noindex`. GitHub Pages toont die bij elk onbekend pad.
+- `/404.html` (`src/pages/404.astro`): foutpagina met `noindex`. Vercel toont die bij een onbekend pad van een statische site.
 - Een verborgen link over de kleinste bol op de homepage (`/page-not-found`) laat de paginaovergang zien.
 
 ## Merkpalet

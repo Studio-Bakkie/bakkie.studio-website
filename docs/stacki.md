@@ -16,7 +16,7 @@ Achtergrond en vergelijking met Webflow: `../studio-bakkie-hackathon/research/po
 
 - Merk-tokens staan als CSS-variabelen in `src/styles/global.css`. Pas ze daar aan en niet per element, dan werkt de wijziging overal door.
 - De glazen bol (`src/scripts/glass-orb.ts`) en de paginaovergang (`src/scripts/page-transition.ts`) zijn scripts, geen canvas-elementen: bewerk die in code.
-- Publiceren gaat via een pull request naar `main` en pas na goedkeuring. De GitHub Pages-workflow publiceert bij elke merge. Gebruik de publiceerknop van Stacki dus niet voor Cloudflare of Vercel.
+- Publiceren gaat via een pull request naar `main` en pas na goedkeuring. Vercel publiceert bij elke merge naar `main`. Gebruik de publiceerknop van Stacki dus niet.
 - Zet geen klantdata, geheimen of persoonsgegevens in de repo; de inhoud is openbaar.
 - Het AI-paneel van Stacki draait op Claude Code en leest `AGENTS.md`. Daarmee werkt dezelfde Knowledge Pull als in een gewone Claude Code-sessie.
 
